@@ -5,7 +5,7 @@
 ## Wildberries ![Wildberries](https://i.imgur.com/LIcBHDo.png)
 
 ### Гугл таблица
-### Шаблон регистрации аккаунтов
+### [Шаблон регистрации аккаунтов](https://github.com/siberianworker/mda_robotic/wiki/wb_regakk)
 ### Шаблон выкупы
 ### Шаблон код
 ### Шаблон накрутка
