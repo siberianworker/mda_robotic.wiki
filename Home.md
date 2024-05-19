@@ -2,8 +2,7 @@
 
 # Главная страница википедии MDA Robotic!
 
-## Wildberries
-![Wildberries](https://i.imgur.com/Vpxi05V.png)
+## Wildberries ![Wildberries](https://i.imgur.com/Vpxi05V.png)
 
 ### Гугл таблица
 ### Шаблон регистрации аккаунтов
