@@ -22,7 +22,7 @@
 ### Шаблон накрутка
 ### Шаблон отзыв
 
-## Avito ![Avito](https://i.imgur.com/1A9c9v7.png)
+## Avito ![Avito](https://i.imgur.com/dyRcOLd.png)
 
 ### Гугл таблица
 ### Шаблон регистрации аккаунтов
