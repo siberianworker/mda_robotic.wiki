@@ -10,7 +10,7 @@
 ### [Шаблон регистрации аккаунтов](https://github.com/siberianworker/mda_robotic/wiki/wb_regakk)
 ### Шаблон выкупы
 ### Шаблон код
-### Шаблон [накрутка](https://github.com/siberianworker/mda_robotic/wiki/wb_nakrutka)
+### [Шаблон накрутка](https://github.com/siberianworker/mda_robotic/wiki/wb_nakrutka)
 ### Шаблон отзыв
 ### Шаблон склик
 ### Шаблон лайк/дизлайк
