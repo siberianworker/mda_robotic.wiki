@@ -2,13 +2,15 @@
 
 # Главная страница википедии MDA Robotic!
 
+Описание пунктов шаблонов и столбцов гугл таблиц.
+
 ## Wildberries ![Wildberries](https://i.imgur.com/LIcBHDo.png)
 
-### Гугл таблица
+### [Гугл таблица](https://github.com/siberianworker/mda_robotic/wiki/wb_sheets)
 ### [Шаблон регистрации аккаунтов](https://github.com/siberianworker/mda_robotic/wiki/wb_regakk)
 ### Шаблон выкупы
 ### Шаблон код
-### Шаблон накрутка
+### Шаблон [накрутка](https://github.com/siberianworker/mda_robotic/wiki/wb_nakrutka)
 ### Шаблон отзыв
 ### Шаблон склик
 ### Шаблон лайк/дизлайк
